@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace HW8
+namespace HW7
 {
     // yakit turleri
     enum FuelType
